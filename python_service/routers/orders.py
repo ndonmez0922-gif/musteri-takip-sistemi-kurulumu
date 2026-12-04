@@ -1,4 +1,3 @@
-
 from fastapi import APIRouter, Depends, Request
 from fastapi.responses import RedirectResponse
 
@@ -116,7 +115,7 @@ async def order_message_form(request: Request, order_id: str):
         return RedirectResponse("/login", status_code=303)
     form = await request.form()
     message = str(form.get("message", "")).strip()
-       try:
+    try:
         result = await message_services.simulate_messages(
             {
                 "customerIds": [form.get("customerId")],

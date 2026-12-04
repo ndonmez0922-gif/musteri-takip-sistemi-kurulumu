@@ -7,7 +7,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from config import SERVICE_ROOT, validate_runtime_config
 from security import browser_error, protect_browser_requests
-from routers import auth, customers, orders, reports, cron
+from routers import auth, customers, orders, reports, cron, Whatsapp
 
 
 @asynccontextmanager
@@ -52,3 +52,4 @@ app.include_router(reports.pages_router)
 app.include_router(customers.forms_router)
 app.include_router(orders.forms_router)
 app.include_router(cron.router)
+app.include_router(whatsapp.router)

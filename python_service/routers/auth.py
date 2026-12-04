@@ -154,7 +154,7 @@ async def forgot_password(request: Request):
         with connect(database_url()) as connection:
             with connection.transaction():
                 connection.execute(
-                    "DELETE FROM verification WHERE identifier LIKE 'reset-password:%' AND value = %s",
+                    "DELETE FROM verification WHERE identifier LIKE 'reset-password:%%' AND value = %s",
                     (user["id"],),
                 )
                 connection.execute(

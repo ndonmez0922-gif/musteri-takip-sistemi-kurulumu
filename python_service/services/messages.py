@@ -1,8 +1,8 @@
-import secrets
-from typing import Any
 import asyncio
 import random
 from services.whatsapp import send_whatsapp
+import secrets
+from typing import Any
 
 from fastapi import HTTPException
 from psycopg.rows import dict_row

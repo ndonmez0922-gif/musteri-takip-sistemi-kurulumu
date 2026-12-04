@@ -29,7 +29,7 @@ async def send_whatsapp(phone: str, text: str) -> bool:
                 headers={"apikey": KEY},
                 json={"number": normalize_phone(phone), "text": text},
             )
-                print("WhatsApp yanıt:", r.status_code, r.text[:500])
+        print("WhatsApp yanıt:", r.status_code, r.text[:500])
         if r.status_code not in (200, 201):
             return False
         return True

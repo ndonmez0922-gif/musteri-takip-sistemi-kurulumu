@@ -1,34 +1,60 @@
 <div align="center">
 
-<h1>Müşteri360</h1>
-
-<p><strong>Müşteri ilişkileri ve sipariş takibi, tek bir çalışma alanında.</strong></p>
-
-<p>Müşteri kayıtlarından teslimat takibine kadar günlük CRM işlerinizi tek bir yerde yönetin.<br>
-Türkçe arayüz · FastAPI · PostgreSQL</p>
+<a href="https://musteri-takip-sistemi-kurulumu.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+    <img src="docs/readme/banner-light.svg" alt="Müşteri360 — müşteri, sipariş ve teslimat süreçleri tek bir çalışma alanında." width="100%">
+  </picture>
+</a>
 
 <p>
-  <a href="https://musteri-takip-sistemi-kurulumu.vercel.app/"><img alt="Canlı uygulama" src="https://img.shields.io/badge/Canl%C4%B1%20uygulama-A%C3%A7-3569e8?style=flat-square"></a>
-  <img alt="Vercel" src="https://img.shields.io/badge/Bar%C4%B1nd%C4%B1rma-Vercel-111827?style=flat-square&logo=vercel&logoColor=white">
-  <img alt="Python ve FastAPI" src="https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/Veritaban%C4%B1-Neon%20PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <a href="https://musteri-takip-sistemi-kurulumu.vercel.app/"><img src="https://img.shields.io/badge/Canl%C4%B1%20uygulama-M%C3%BC%C5%9Fteri360-3569E8?style=for-the-badge" alt="Müşteri360 canlı uygulaması"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Yerel%20kurulum-H%C4%B1zl%C4%B1%20ba%C5%9Flang%C4%B1%C3%A7-17233B?style=for-the-badge" alt="Hızlı başlangıç"></a>
 </p>
 
-<p><a href="#features">Özellikler</a> · <a href="#architecture">Mimari</a> · <a href="#local-development">Yerel geliştirme</a> · <a href="#deployment">Dağıtım</a> · <a href="#testing">Testler</a> · <a href="#security">Güvenlik</a></p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white" alt="Python 3.12+">
+  <img src="https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Deploy-Vercel-111827?logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Database-Neon%20PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="Neon PostgreSQL">
+</p>
+
+<p>
+  <a href="#why">Neden</a> ·
+  <a href="#how-it-works">Nasıl çalışır</a> ·
+  <a href="#product">Ürün</a> ·
+  <a href="#architecture">Mimari</a> ·
+  <a href="#quick-start">Hızlı başlangıç</a> ·
+  <a href="#deployment">Dağıtım</a> ·
+  <a href="#testing">Testler</a> ·
+  <a href="#security">Güvenlik</a>
+</p>
 
 </div>
 
----
+<br>
 
-<a id="overview"></a>
-## Genel bakış
+<p align="center">
+  <img src="docs/readme/workflow.svg" alt="Müşteri360 iş akışı: müşteri kaydı, işlem geçmişi, sipariş durumu ve raporlar." width="100%">
+</p>
 
-Müşteri360; müşteri kayıtlarını, satın alma geçmişini, siparişleri ve teslimat durumlarını tek yerde takip etmek için geliştirilmiş Türkçe bir CRM uygulamasıdır. Uygulama, mevcut PostgreSQL veritabanını kullanır ve müşteri verilerini oturum açmış kullanıcıya göre sınırlar.
+<a id="why"></a>
+## Neden Müşteri360?
+
+Müşteri bilgileri, alışveriş geçmişi ve sipariş durumu çoğu zaman farklı yerlerde takip edilir. Müşteri360 bu kayıtları tek bir Türkçe CRM çalışma alanında bir araya getirir; her kullanıcı kendi müşteri ve sipariş verileriyle çalışır.
+
+<a id="how-it-works"></a>
+## Nasıl çalışır?
+
+Müşteri profilini oluşturun, satın alma/iade/değişim geçmişini kaydedin ve ilgili siparişleri takip edin. Sipariş durumunu ve isteğe bağlı tahmini teslim tarihini güncel tutun; rapor ekranından genel görünümü inceleyin.
+
+<a id="product"></a>
+## Ürün
 
 > **Mesajlaşma hakkında:** SMS ve WhatsApp bağlantıları kullanıcının kendi mesaj uygulamasını açar. Sipariş durumu değişiklikleri ve gecikme uyarıları demo amaçlı uygulama kayıtlarıdır; gerçek SMS veya WhatsApp gönderimi yapılmaz.
 
 <a id="features"></a>
-## Özellikler
+### Özellikler
 
 | Alan | Özellikler |
 | --- | --- |
@@ -80,8 +106,8 @@ Better Auth döneminden kalan hesaplar ve CRM verileri aynı veritabanında koru
 | Veritabanı | PostgreSQL (Neon), Psycopg 3 |
 | Oturum ve parola | PostgreSQL oturumları, Better Auth uyumlu scrypt |
 
-<a id="local-development"></a>
-## Yerel geliştirme
+<a id="quick-start"></a>
+## Hızlı başlangıç
 
 ### Gereksinimler
 

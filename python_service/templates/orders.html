@@ -23,7 +23,7 @@
   {% endif %}
 </section>
 <section class="customer-panel order-list-panel">
-  <div class="panel-heading"><div><h2>Sipariş listesi</h2><p>{{ filtered_count }} sipariş</p></div><span class="demo-label">Bildirimler demo amaçlıdır</span></div>
+  <div class="panel-heading"><div><h2>Sipariş listesi</h2><p>{{ filtered_count }} sipariş</p></div><span class="demo-label">Mesajlar WhatsApp ile gönderilir</span>
   <div class="table-wrap"><table class="orders-table">
     <thead><tr><th>SİPARİŞ</th><th>MÜŞTERİ</th><th>TUTAR</th><th>TESLİMAT</th><th>DURUMU GÜNCELLE</th><th>MESAJ ÖNİZLEMESİ</th></tr></thead>
     <tbody>
@@ -55,14 +55,14 @@
           {% if order.sms_url %}
             <div class="message-actions">
               <a class="secondary-button small-button" href="{{ order.sms_url }}">SMS taslağı</a>
-              <a class="secondary-button small-button" href="{{ order.whatsapp_url }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="secondary-button small-button" href="{{ order.whatsapp_url }}" target="_blank" rel="noopener noreferrer">WhatsApp'ta aç</a>
             </div>
             <form method="post" action="/orders/{{ order.id }}/message" class="demo-form">
               <input type="hidden" name="_csrf" value="{{ csrf_token }}">
               <input type="hidden" name="customerId" value="{{ order.customerId }}">
               <input type="hidden" name="message" value="{{ order.message }}">
               <label class="consent-label"><input type="checkbox" name="consentConfirmed" required> İzin doğrulandı</label>
-              <button class="text-button" type="submit">Demo kaydı oluştur (SMS gönderilmez)</button>
+              <button class="secondary-button small-button" type="submit">WhatsApp ile gönder</button>
             </form>
           {% else %}<span class="date-label">Mesaj için geçerli telefon numarası yok.</span>{% endif %}
         </td>

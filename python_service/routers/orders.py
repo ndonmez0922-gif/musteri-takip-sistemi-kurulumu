@@ -116,8 +116,8 @@ async def order_message_form(request: Request, order_id: str):
         return RedirectResponse("/login", status_code=303)
     form = await request.form()
     message = str(form.get("message", "")).strip()
-    try:
-        await message_services.simulate_messages(
+       try:
+        result = await message_services.simulate_messages(
             {
                 "customerIds": [form.get("customerId")],
                 "message": message,
@@ -127,4 +127,9 @@ async def order_message_form(request: Request, order_id: str):
         )
     except Exception as error:
         return form_error_redirect("/orders", error)
-    return redirect_with_flash("/orders", notice="Demo bildirimi kaydedildi; gerçek SMS gönderilmedi.")
+    if result.get("sent"):
+        return redirect_with_flash("/orders", notice="Mesaj WhatsApp ile gönderildi.")
+    return redirect_with_flash(
+        "/orders",
+        error="Mesaj gönderilemedi. WhatsApp bağlantısını kontrol edin.",
+    )

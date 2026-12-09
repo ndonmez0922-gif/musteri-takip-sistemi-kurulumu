@@ -193,7 +193,7 @@ macOS/Linux'ta aynı Python komutu kullanılabilir. Testler veritabanı bağlant
 <a id="security"></a>
 ## Güvenlik ve veri
 
-- Parolalar düz metin olarak saklanmaz; session token'ları veritabanında hash'li tutulur.
+- Parolalar düz metin olarak saklanmaz; session token'ları veritabanında hash'li tutulmakta.
 - Oturum çerezleri `HttpOnly` ve `SameSite=Lax` olarak ayarlanır; yazma istekleri CSRF ve origin kontrolleriyle korunur.
 - Müşteri, işlem, sipariş ve rapor sorguları oturum açmış kullanıcının kimliğiyle sınırlandırılır.
 - Veritabanı ve e-posta sırlarını yalnızca sunucu ortam değişkenlerinde tutun; Git'e veya `NEXT_PUBLIC_` değişkenlerine eklemeyin.

@@ -46,7 +46,7 @@ Müşteri bilgileri, alışveriş geçmişi ve sipariş durumu çoğu zaman fark
 <a id="how-it-works"></a>
 ## Nasıl çalışır?
 
-Müşteri profilini oluşturun, satın alma/iade/değişim geçmişini kaydedin ve ilgili siparişleri takip edin. Sipariş durumunu ve isteğe bağlı tahmini teslim tarihini güncel tutun; rapor ekranından genel görünümü inceleyin.
+Müşteri profilini oluşturun, satın alma/iade/değişim geçmişini kaydedin ve ilgili siparişleri takip edin. Sipariş durumunu ve isteğe bağlı tahmini teslim tarihini güncel tutun; rapor ekranından genel görünümü inceleyebilirsiniz.
 
 <a id="product"></a>
 ## Ürün
